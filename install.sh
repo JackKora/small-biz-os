@@ -3,7 +3,6 @@
 set -euo pipefail
 
 default_dir=$HOME/small-biz-os-data
-marker=.small-biz-os
 
 usage() { echo "Usage: ./install.sh [--data-dir PATH]"; }
 die() { echo "Error: $1" >&2; exit 1; }
@@ -44,7 +43,7 @@ if [ -e "$data" ]; then
   [ -d "$data" ] || die "$data exists and is not a directory"
   data=$(cd "$data" && pwd -P)
   [ "$data" != "$HOME" ] || die "the data directory cannot be your home directory"
-  if [ -n "$(ls -A "$data")" ] && [ ! -e "$data/$marker" ]; then
+  if [ -n "$(ls -A "$data" | grep -vx '.git')" ] && [ ! -L "$data/CLAUDE.md" ]; then
     die "$data is not empty and is not a Small Business OS data repository"
   fi
 fi
@@ -76,7 +75,6 @@ link "$router" "$data/CLAUDE.md"
 link "$logic/skills" "$data/.claude/skills"
 
 [ -d "$data/.git" ] || git init -q "$data"
-touch "$data/$marker"
 exclude=$data/.git/info/exclude
 mkdir -p "$(dirname "$exclude")"
 for entry in CLAUDE.md .claude/skills; do
