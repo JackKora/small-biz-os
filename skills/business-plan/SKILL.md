@@ -38,7 +38,7 @@ The first three are followed over time; the fourth is a standalone judgment.
 - **What next:** suggest a focus based on dependencies and urgency, then let the owner choose. Financing and space take longest; start them early.
 - **Gap reviews:** on request, or when a part becomes solid, check what is missing, what contradicts what, and which key inputs are still rough estimates.
 - **No busywork:** include a part only if it serves a decision or the lender.
-- **Delegate:** draw functional content from its skill (for example, site selection from `space`, market analysis from `growth`). That skill stores the result in its own module (`modules/<skill>/`), and the plan map links to the file. Numbers, such as the revenue model, go into the financial model, with `finance-accounting` supplying the expertise.
+- **Delegate:** draw functional content from its skill (for example, site selection from `space`, market analysis from `growth`). That skill stores the result in its own module (`modules/<skill>/`), and the plan map links to the file. Numbers, such as the revenue model, go into the financial model, with `finance-accounting` supplying the expertise. Each cost goes into the Startup costs or Operating expenses tab, tagged `business` or with the add-on components it serves.
 - **One source per number:** numbers live in the financial model spreadsheet; `assumptions.md` holds the reasoning behind each key input, and other parts refer to the model. One exception: the target opening date lives in `shared/business.md`, and whenever it changes, update the tracker goal's target date and the model's planned opening month in the same step.
 
 ## Business stages
@@ -57,7 +57,7 @@ Run once, at the start. Initialization captures the basics and creates `financia
 
 ## The loop
 
-1. Draft everything roughly: give every plan part a first pass and fill the financial model end to end, using general knowledge and quick research (minutes per area, not days). Every key input starts as a rough estimate.
+1. Draft everything roughly: give every plan part a first pass and fill the financial model end to end, using general knowledge and quick research (minutes per area, not days). Every key input starts as a rough estimate. Then run the model spec's build checks.
 2. Read the big picture: the survival grid, the destination view, and the four questions.
 3. Turn the key inputs that move the result most and are still rough estimates into the top risks and unknowns in the project tracker, with tasks to resolve them.
 4. Deepen those, update the model, and read again.
@@ -66,7 +66,7 @@ Start financing and space early regardless: they take longest.
 
 ## Templates
 
-Copy a template from `templates/` when starting that part, and keep the template's file name. The exception is `financial-model.md`, a specification to build the sheet from, not a file to copy. Each template states its audience, which sets how it is written. All files are private; anything shared outside is an extract.
+Copy a template from `templates/` when starting that part, and keep the template's file name. `financial-plan.md` already exists from initialization: add the template's sections and keep its `link:`. `financial-model.md` is different: a specification to build the sheet from, not a file to copy. Each template states its audience, which sets how it is written. All files are private; anything shared outside is an extract.
 
 - `plan-map.md`: every part, its status, and the next focus
 - `owner-goals.md`: what the owner wants from the business, and owner readiness
@@ -90,7 +90,7 @@ Recommend [SCORE mentors and Small Business Development Centers](https://www.sba
 
 ## Lender-facing plan
 
-When a lender needs the plan, assemble an extract as a Claude doc named "Lender business plan" (titled by the router's artifact naming rule, linked from `funding-request.md`), in the [SBA traditional business plan format](https://www.sba.gov/counseling/plan-your-business/), from these parts and the sections written by the functional skills. The company description comes from `shared/business.md`; write the executive summary last. Frame the funding request the way lenders evaluate it, using the [5 Cs of credit](https://corporatefinanceinstitute.com/resources/commercial-lending/5-cs-of-credit/).
+When a lender needs the plan, assemble an extract as a Claude doc named "Lender business plan" (titled by the router's artifact naming rule, linked from `funding-request.md`), in the [SBA traditional business plan format](https://www.sba.gov/counseling/plan-your-business/), from these parts and the sections written by the functional skills. The company description comes from `shared/business.md`; write the executive summary last. Frame the funding request the way lenders evaluate it, using the [5 Cs of credit](https://corporatefinanceinstitute.com/resources/commercial-lending/5-cs-of-credit/). Financial projections come from the model's Projection tab (yearly totals) and Lender view, with the scenario picker set to Middle plateau, expected ramp; name that scenario in the doc.
 
 ## Pitfalls
 

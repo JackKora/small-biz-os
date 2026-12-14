@@ -23,6 +23,7 @@ Status is one of: not started, rough estimate, better estimate, solid.
 | Market analysis | file in `modules/growth/` | not started | |
 | Marketing and sales plan | file in `modules/growth/` | not started | |
 | Offerings | file in `modules/offerings/` | not started | |
+| Add-on offerings | one file per add-on idea in `modules/offerings/` | not started | |
 | Space | file in `modules/space/` | not started | |
 | Operations plan | file in `modules/operations/` | not started | |
 | Organization and management | file in `modules/people/` | not started | |

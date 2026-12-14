@@ -7,7 +7,7 @@ description: Hiring and managing the people who work for the business, including
 
 ## Roles and organization
 
-Which roles the business needs and when, and what the owner should stop doing as the team grows.
+Which roles the business needs and when, and what the owner should stop doing as the team grows. In the model, core staff are the core labor steps on the Operating expenses tab; add-on staff are their own tagged rows.
 Pitfalls: hiring too late, so the owner burns out; hiring before revenue can support payroll; unclear roles, so tasks get dropped or duplicated.
 
 ## Worker types
@@ -32,7 +32,7 @@ Pitfalls: putting new hires to work without training, so quality and safety depe
 
 ## Pay and payroll
 
-Employee versus contractor classification, minimum wage, overtime, payroll provider setup, and payroll taxes (with `finance-accounting`).
+Employee versus contractor classification, minimum wage, overtime, payroll provider setup, and payroll taxes (with `finance-accounting`). In the model, payroll burden is a Global inputs value, and the owner coverage hourly rate is on the Operating expenses tab.
 Pitfalls: paying employees as contractors; mishandling overtime; running payroll by hand instead of through a provider, which raises the risk of tax deposit errors.
 
 ## Policies and handbook

@@ -14,4 +14,4 @@ Strength is one of: anecdote (someone said so), signal (observed behavior, such 
 
 ## What it means for the plan
 
-Which assumptions this evidence supports or contradicts. Update `assumptions.md` accordingly.
+Which assumptions this evidence supports or contradicts, especially the plateau fill rates, months to plateau, and the share of visits that buy each add-on component. Update `assumptions.md` accordingly.

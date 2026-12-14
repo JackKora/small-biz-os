@@ -7,7 +7,7 @@ description: Bringing in revenue, including market and competitors, brand, websi
 
 ## Market and competitors
 
-The market's size and direction, who the competitors are, and how customers choose among them.
+The market's size and direction, who the competitors are, and how customers choose among them. Market sizing backs the plateau fill rates in the financial model (Global inputs).
 Pitfalls: assuming there is no competition; judging competitors only by price; sizing the market from optimism instead of evidence.
 
 ## Positioning and brand

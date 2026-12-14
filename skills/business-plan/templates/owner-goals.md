@@ -10,13 +10,13 @@ _Audience: owner._
 
 - Income needed, and by when (the yearly figure is an input in the financial model's Global inputs tab)
 - Hours and days I am willing to work, at first and later
-- When and how I want to step back from day-to-day work
+- When and how I want to step back from day-to-day work (the hours that need an added person feed the model's owner coverage inputs in the Operating expenses tab)
 - How much risk I and my household can accept
 - Other personal goals
 
 ## Owner readiness
 
 - Personal credit
-- Cash I can contribute without endangering the household (the amount is in the financial model's Startup costs tab)
+- Cash I can contribute without endangering the household (the owner cash contribution row in the financial model's Startup costs tab)
 - How long the household can go without income from the business
 - Who will guarantee the loan (details in `downside-and-exit.md`)

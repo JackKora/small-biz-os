@@ -15,7 +15,7 @@ What the model says, in a few plain sentences.
 
 ## Destination and journey
 
-What the low, middle, and high plateaus look like, and what the slow, expected, and fast journeys look like.
+What the low, middle, and high plateaus look like, and what the slow, expected, and fast journeys look like (the driver rows in the Global inputs tab).
 
 ## Reading the summary
 
@@ -27,7 +27,7 @@ The main cost drivers and how the business makes money.
 
 ## Break-even and cash runway
 
-When the business covers all its costs, including loan payments, and how long the cash lasts in each scenario.
+When the business covers all its costs, including loan payments (the first month the Projection tab's net cash flow stays above zero, with the scenario picker set to Middle plateau, expected ramp; name that scenario), and how long the cash lasts in each scenario (the survival grid and the month of each lowest point).
 
 ## Owner step-back point
 

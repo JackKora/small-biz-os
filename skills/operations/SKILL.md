@@ -19,7 +19,7 @@ Pitfalls: procedures that live only in the owner's head; checklists too long for
 
 ## Scheduling and capacity
 
-Matching staff and space to demand at peak and off-peak times. This skill owns capacity planning across the business.
+Matching staff and space to demand at peak and off-peak times. This skill owns capacity planning across the business: it sets the Revenue tab's units at full capacity per month and checks the core labor steps (Operating expenses tab) against real staffing.
 Pitfalls: overbooking, which hurts quality and safety; understaffing peaks while overstaffing quiet times.
 
 ## Suppliers and inventory

@@ -8,7 +8,7 @@ _Audience: owner only._
 
 ## Exit criteria
 
-The numbers, and how long they must persist, that trigger a decision to stop or continue. Set before opening, using the financial model's scenarios to judge what is too slow or too low. Early on, a slow climb toward a high plateau looks like a business settling low, so base the criteria on leading indicators, not on profit alone.
+The numbers, and how long they must persist, that trigger a decision to stop or continue. Set before opening, using the financial model's scenarios to judge what is too slow or too low. Early on, a slow climb toward a high plateau looks like a business settling low, so base the criteria on leading indicators, not on profit alone. The Scenarios tab's Fullness columns show what each ramp and plateau looks like month by month.
 
 ## Post-opening check-ins
 

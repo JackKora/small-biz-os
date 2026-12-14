@@ -9,7 +9,7 @@ The lease is usually the largest fixed cost and the hardest commitment to undo. 
 
 ## Requirements
 
-Size, layout, ceiling height, parking, accessibility, and room to grow.
+Size, layout, ceiling height, parking, accessibility, and room to grow. The add-on option chosen (see `offerings`) can change requirements and build-out, so settle them roughly before the opening commitment gates.
 Pitfalls: picking a space and fitting the business into it, instead of defining requirements first; overlooking restroom, accessibility, and exit requirements that can force costly changes.
 
 ## Site selection
@@ -24,7 +24,7 @@ Pitfalls: signing a lease before confirming zoning, then being unable to get per
 
 ## Lease economics
 
-Base rent, gross versus triple-net, common area maintenance charges, escalations, tenant improvement allowance, free rent, and total occupancy cost as a share of projected revenue.
+Base rent, gross versus triple-net, common area maintenance charges, escalations, tenant improvement allowance, free rent, and total occupancy cost as a share of projected revenue. In the model, rent is an Operating expenses row (free months through its Starts column), and deposits and build-out are Startup costs rows; note escalations and the improvement allowance in `assumptions.md`.
 Pitfalls: comparing base rent instead of total occupancy cost; underestimating triple-net and maintenance charges and how they rise each year; rent that projected revenue cannot comfortably support.
 
 ## Negotiation
@@ -34,7 +34,7 @@ Pitfalls: negotiating with only one site in play; accepting the landlord's first
 
 ## Build-out
 
-Design, contractor selection, budget, contingency, and schedule. Permits belong to `risk-compliance`.
+Design, contractor selection, budget, contingency, and schedule. Permits belong to `risk-compliance`. In the model, the build-out contingency is the single contingency row in Startup costs; expected overruns are the journey's startup cost overrun.
 Pitfalls: rent starting before build-out and permits are done; no contingency; hiring a contractor without checking licenses, references, and insurance. Delays push back opening while rent and loan payments may already be due.
 
 ## Landlord relationship and facility upkeep

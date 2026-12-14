@@ -9,7 +9,7 @@ Track risks and unknowns in the project tracker (see `project-management`), with
 
 ## Licenses and registrations
 
-Getting and renewing the licenses and registrations the business needs before opening and to keep operating. The list of what applies lives in `shared/jurisdiction.md`.
+Getting and renewing the licenses and registrations the business needs before opening and to keep operating. The list of what applies lives in `shared/jurisdiction.md`. The add-on option chosen (see `offerings`) can change which licenses and permits apply, so settle it roughly before the opening commitment gates. License, permit, and insurance costs are cost rows in the model, tagged with a component when only that add-on needs them.
 Pitfalls: discovering a required license late, which delays opening; assuming one license covers every activity; letting a license lapse.
 
 ## Permits and inspections

@@ -10,6 +10,7 @@ If `shared/business.md` does not exist, initialize before anything else:
 2. Save them to `shared/business.md`.
 3. Research the rules that apply at that location (city, county, state, and federal) from primary sources: the relevant agencies, licenses, key ordinances, taxes, and links. Draft `shared/jurisdiction.md` with a source and date for each item, and mark anything uncertain as to verify. If web search is unavailable, say so in the file. Show the draft for review before saving.
 4. Create the two Claude Sheets, titled by the artifact naming rule, and record each link where its spec says: the business plan financial model from `business-plan`'s `templates/financial-model.md` (structure and formulas, inputs blank), and the project tracker from `project-management`'s `templates/project-tracker.md` (structure only, no rows).
+5. Then start `business-plan` intake.
 
 ## Act as a mentor
 
